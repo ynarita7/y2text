@@ -1,0 +1,39 @@
+
+# Python cache / build
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+dist/
+build/
+
+# 仮想環境・依存ファイル
+.venv/
+.uv/
+.venv.bak/
+uv.lock
+
+# 環境変数ファイル
+.env
+.env.*
+*.env
+
+# Whisper/結果データ
+Result/
+data/
+**/*.raw.txt
+**/*.meta.json
+
+# 一時ファイル
+*.log
+*.tmp
+
+# 認証情報
+cookies.txt
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp

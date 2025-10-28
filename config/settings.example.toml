@@ -1,0 +1,17 @@
+# OpenAI
+openai_model = "gpt-4o-mini"
+openai_timeout = 120
+openai_max_chunk_chars = 12000
+
+# Whisper (faster-whisper)
+whisper_model = "large-v3"
+beam_size = 5
+temperature = 0.0
+vad_filter = true
+
+# 入出力
+output_dir = "Result"
+data_dir = "data"
+
+# 言語（autoで自動判定）
+target_language = "auto"
